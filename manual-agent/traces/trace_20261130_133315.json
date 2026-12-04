@@ -1,0 +1,18 @@
+{
+  "goal": "Порівняй city, town і village",
+  "stop_reason": "api_error",
+  "steps": 1,
+  "llm_calls": 1,
+  "actions": 0,
+  "final_answer": "Агент зупинився через помилку API: 429 RESOURCE_EXHAUSTED.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "api_error",
+      "arguments": null,
+      "decision_summary": "",
+      "observation": "API ERROR 429",
+      "seconds": 212.62
+    }
+  ]
+}

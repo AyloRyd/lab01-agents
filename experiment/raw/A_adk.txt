@@ -1,0 +1,11 @@
+Deprecated. Please migrate to the async method.
+TOOL CALL: lookup_place_type {'name': 'hamlet'}
+TOOL RESULT: lookup_place_type -> {'result': 'hamlet: Невелика сільська громада, зазвичай менше 100-200 жителів, з мінімальною інфраструктурою. Рекомендований admin_level: 7-10. Flanr імпортує й
+
+FINAL ANSWER:
+За даними OpenStreetMap, `place=hamlet` — це невелика сільська громада, зазвичай менше 100-200 жителів, з мінімальною інфраструктурою. Рекомендований `admin_level`: 7-10. 
+
+Щодо імпорту в застосунку Flanr: Flanr імпортує його як місто.
+
+[adk] LLM calls: 3, tool calls: 1, time: 6.18 s
+saved: runs/adk_20261204_160451.json

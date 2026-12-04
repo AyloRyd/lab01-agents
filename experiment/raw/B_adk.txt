@@ -1,0 +1,14 @@
+Deprecated. Please migrate to the async method.
+TOOL CALL: lookup_place_type {'name': 'suburb'}
+TOOL CALL: lookup_place_type {'name': 'neighbourhood'}
+TOOL RESULT: lookup_place_type -> {'result': 'suburb: Частина міста (town або city) з відомою назвою і часто власною ідентичністю. Рекомендований admin_level: 8-10. Flanr не вважає її окремим мі
+TOOL RESULT: lookup_place_type -> {'result': 'neighbourhood: Менша названа локалізована частина suburb великого міста, town або village. Рекомендований admin_level: 8-11. Flanr не вважає її окре
+
+FINAL ANSWER:
+Ось порівняння `suburb` і `neighbourhood` на основі перевірених даних OpenStreetMap та правил імпорту Flanr:
+
+* **`suburb`**: Частина міста (`town` або `city`) з відомою назвою і часто власною ідентичністю. Рекомендований `admin_level`: 8–10. **Flanr** не вважає його окремим містом, за винятком випадків, коли це столиця країни (`capital=yes`).
+* **`neighbourhood`**: Менша названа локалізована частина `suburb` великого міста, `town` або `village`. Рекомендований `admin_level`: 8–11. **Flanr** не вважає його окремим містом.
+
+[adk] LLM calls: 3, tool calls: 2, time: 5.33 s
+saved: runs/adk_20261204_160631.json

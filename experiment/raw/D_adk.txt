@@ -1,0 +1,9 @@
+Deprecated. Please migrate to the async method.
+TOOL CALL: lookup_place_type {'name': 'borough'}
+TOOL RESULT: lookup_place_type -> {'result': "NOT_FOUND: no verified information about place type 'borough'."}
+
+FINAL ANSWER:
+Для значення `place=borough` у мене немає перевірених даних.
+
+[adk] LLM calls: 3, tool calls: 1, time: 3.26 s
+saved: runs/adk_20261204_160845.json

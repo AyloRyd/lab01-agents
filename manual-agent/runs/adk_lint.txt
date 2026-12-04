@@ -1,0 +1,15 @@
+  ▸ uv sync --dev --extra lint
+Resolved 182 packages in 3ms
+   Building adk-agent @ file:///home/ayloryd/Documents/nure/7/ai/lab01-agents/adk-agent
+      Built adk-agent @ file:///home/ayloryd/Documents/nure/7/ai/lab01-agents/adk-agent
+Prepared 1 package in 1.85s
+Uninstalled 1 package in 0.85ms
+Installed 1 package in 1ms
+ ~ adk-agent==0.1.0 (from file:///home/ayloryd/Documents/nure/7/ai/lab01-agents/adk-agent)
+  ▸ uv run ruff check .
+All checks passed!
+  ▸ uv run ruff format . --check
+13 files already formatted
+  ▸ uv run codespell
+  ▸ uv run ty check .
+All checks passed!

@@ -1,0 +1,14 @@
+{
+  "query": "Розкажи про place=hamlet",
+  "llm_calls": 3,
+  "tool_calls": [
+    {
+      "tool": "lookup_place_type",
+      "args": {
+        "name": "hamlet"
+      }
+    }
+  ],
+  "seconds": 6.18,
+  "answer": "За даними OpenStreetMap, `place=hamlet` — це невелика сільська громада, зазвичай менше 100-200 жителів, з мінімальною інфраструктурою. Рекомендований `admin_level`: 7-10. \n\nЩодо імпорту в застосунку Flanr: Flanr імпортує його як місто."
+}

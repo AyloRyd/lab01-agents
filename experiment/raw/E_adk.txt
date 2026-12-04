@@ -1,0 +1,7 @@
+Deprecated. Please migrate to the async method.
+
+FINAL ANSWER:
+OpenStreetMap (OSM) — це спільний проєкт зі створення вільної та відкритої географічної карти світу, яку редагують і створюють волонтери за допомогою даних GPS, аерознімків та місцевих знань. Усі дані карти поширюються під вільними ліцензіями.
+
+[adk] LLM calls: 1, tool calls: 0, time: 1.93 s
+saved: runs/adk_20261204_160945.json
