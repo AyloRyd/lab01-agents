@@ -1,0 +1,20 @@
+{
+  "query": "Порівняй suburb і neighbourhood",
+  "llm_calls": 3,
+  "tool_calls": [
+    {
+      "tool": "lookup_place_type",
+      "args": {
+        "name": "suburb"
+      }
+    },
+    {
+      "tool": "lookup_place_type",
+      "args": {
+        "name": "neighbourhood"
+      }
+    }
+  ],
+  "seconds": 5.65,
+  "answer": "Ось порівняння значень тегу `place` для **suburb** та **neighbourhood** на основі перевірених даних:\n\n* **suburb**: \n  * **Опис:** Частина міста (`town` або `city`) з відомою назвою і часто власною ідентичністю.\n  * **Рекомендований `admin_level`:** 8–10.\n  * **Статус у Flanr:** Flanr не вважає її окремим містом, крім випадку, коли це столиця країни (`capital=yes`).\n\n* **neighbourhood**: \n  * **Опис:** Менша названа локалізована частина `suburb` великого міста, `town` або `village`.\n  * **Рекомендований `admin_level`:** 8–11.\n  * **Статус у Flanr:** Flanr не вважає її окремим містом."
+}

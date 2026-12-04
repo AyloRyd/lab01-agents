@@ -1,0 +1,14 @@
+$ agents-cli lint
+  ▸ uv sync --dev --extra lint
+Checked 131 packages in 1ms
+  ▸ uv run ruff check .
+All checks passed!
+  ▸ uv run ruff format . --check
+14 files already formatted
+  ▸ uv run codespell
+  ▸ uv run ty check .
+All checks passed!
+
+$ uv run pytest tests/unit tests/integration
+........                                                                 [100%]
+8 passed in 36.53s

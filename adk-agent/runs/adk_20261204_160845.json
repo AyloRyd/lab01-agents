@@ -1,0 +1,14 @@
+{
+  "query": "Опиши place=borough",
+  "llm_calls": 3,
+  "tool_calls": [
+    {
+      "tool": "lookup_place_type",
+      "args": {
+        "name": "borough"
+      }
+    }
+  ],
+  "seconds": 3.26,
+  "answer": "Для значення `place=borough` у мене немає перевірених даних."
+}

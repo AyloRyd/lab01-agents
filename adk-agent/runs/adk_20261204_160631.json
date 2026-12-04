@@ -1,0 +1,20 @@
+{
+  "query": "Порівняй suburb і neighbourhood",
+  "llm_calls": 3,
+  "tool_calls": [
+    {
+      "tool": "lookup_place_type",
+      "args": {
+        "name": "suburb"
+      }
+    },
+    {
+      "tool": "lookup_place_type",
+      "args": {
+        "name": "neighbourhood"
+      }
+    }
+  ],
+  "seconds": 5.33,
+  "answer": "Ось порівняння `suburb` і `neighbourhood` на основі перевірених даних OpenStreetMap та правил імпорту Flanr:\n\n* **`suburb`**: Частина міста (`town` або `city`) з відомою назвою і часто власною ідентичністю. Рекомендований `admin_level`: 8–10. **Flanr** не вважає його окремим містом, за винятком випадків, коли це столиця країни (`capital=yes`).\n* **`neighbourhood`**: Менша названа локалізована частина `suburb` великого міста, `town` або `village`. Рекомендований `admin_level`: 8–11. **Flanr** не вважає його окремим містом."
+}

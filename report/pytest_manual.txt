@@ -1,0 +1,28 @@
+$ uv run pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- lab01-agents/manual-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: lab01-agents/manual-agent
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 17 items
+
+tests/test_environment.py::test_existing_place_type PASSED               [  5%]
+tests/test_environment.py::test_name_is_normalized PASSED                [ 11%]
+tests/test_environment.py::test_unknown_place_type PASSED                [ 17%]
+tests/test_environment.py::test_list_by_kind PASSED                      [ 23%]
+tests/test_environment.py::test_list_unknown_kind PASSED                 [ 29%]
+tests/test_loop.py::test_lookup_then_finish PASSED                       [ 35%]
+tests/test_loop.py::test_stops_at_max_steps PASSED                       [ 41%]
+tests/test_loop.py::test_stops_at_max_llm_calls PASSED                   [ 47%]
+tests/test_loop.py::test_invalid_action_becomes_observation PASSED       [ 52%]
+tests/test_loop.py::test_second_action_is_dispatched PASSED              [ 58%]
+tests/test_validator.py::test_valid_lookup PASSED                        [ 64%]
+tests/test_validator.py::test_invalid_decisions[decision0] PASSED        [ 70%]
+tests/test_validator.py::test_invalid_decisions[decision1] PASSED        [ 76%]
+tests/test_validator.py::test_invalid_decisions[decision2] PASSED        [ 82%]
+tests/test_validator.py::test_invalid_decisions[decision3] PASSED        [ 88%]
+tests/test_validator.py::test_invalid_decisions[decision4] PASSED        [ 94%]
+tests/test_validator.py::test_invalid_decisions[decision5] PASSED        [100%]
+
+============================== 17 passed in 0.91s ==============================

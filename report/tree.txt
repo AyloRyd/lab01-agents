@@ -1,0 +1,44 @@
+$ tree -a -L 3   # без .venv, кешів, traces, uv.lock
+.
+├── .gitignore
+├── adk-agent
+│   ├── .env
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── agents-cli-manifest.yaml
+│   ├── app
+│   │   ├── .adk
+│   │   ├── __init__.py
+│   │   ├── agent.py
+│   │   ├── environment.py
+│   │   └── fast_api_app.py
+│   ├── Dockerfile
+│   ├── GEMINI.md
+│   ├── pyproject.toml
+│   ├── README.md
+│   ├── scripts
+│   │   └── run_query.py
+│   └── tests
+├── experiment
+│   ├── queries.tsv
+│   └── run.sh
+└── manual-agent
+    ├── .env
+    ├── .env.example
+    ├── .python-version
+    ├── agent
+    │   ├── __init__.py
+    │   ├── environment.py
+    │   ├── errors.py
+    │   ├── loop.py
+    │   ├── reasoning.py
+    │   ├── state.py
+    │   └── validator.py
+    ├── baseline.py
+    ├── main.py
+    ├── pyproject.toml
+    ├── README.md
+    └── tests
+        ├── test_environment.py
+        ├── test_loop.py
+        └── test_validator.py

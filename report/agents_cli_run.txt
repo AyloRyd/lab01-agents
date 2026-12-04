@@ -1,0 +1,11 @@
+$ agents-cli run "Чи вважає Flanr hamlet окремим містом?"
+Starting a temporary local server on port 18080 (stops automatically when done).
+[user]: Чи вважає Flanr hamlet окремим містом?
+[adk_agent]: 
+[tool_call: lookup_place_type({"name": "hamlet"})]
+[tool_response: lookup_place_type -> {"result": "hamlet: Невелика сільська громада, зазвичай менше 100-200 жителів, з мінімальною інфраструктурою. Рекомендований admin_level: 7-10. Flanr імпортує його як місто."}]
+Так, Flanr імпортує `hamlet` як місто (невелика сільська громада, зазвичай менше 100-200 жителів, з мінімальною інфраструктурою, рекомендований `admin_level`: 7-10).
+
+Session: e62846e3-91a5-4a1e-800f-f00e1bb79a83
+  One-off session — add --start-server to keep the local server (and its sessions) alive so you can resume with --session-id.
+Local server stopped.
